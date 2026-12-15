@@ -3,6 +3,7 @@
 // 2.3 - Fonction de rendu commune avec FlightPHP
 
 require __DIR__ . '/../vendor/autoload.php';
+require_once __DIR__ . '/../app/models/categorie.php';
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -15,8 +16,11 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
 // Fonction commune pour afficher une page
 function page($vue, $donnees = [])
 {
+    // Récupérer toutes les catégories depuis la base
+    $categories = liste_categories();
+
     Flight::render('partials/header', [
-        'categories' => $donnees['categories'] ?? []
+        'categories' => $categories
     ], 'header');
 
     Flight::render('partials/footer', [], 'footer');

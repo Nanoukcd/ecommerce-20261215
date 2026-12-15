@@ -8,21 +8,21 @@
 
 ## 1. Identification
 
-| Champ                                                   | Valeur      |
-| ------------------------------------------------------- | ----------- |
-| Promotion / groupe                                      | P19         |
-| Date du TD                                              | 15-12-26    |
-| Dépôt Git (URL)                                         | https://... |
-| Branche rendue                                          | `main`      |
-| Dernier commit rendu (hash)                             |             |
-| Lien vers le dépôt public ou accès donné à l'enseignant |             |
+| Champ                                                   | Valeur                                                  |
+| ------------------------------------------------------- | ------------------------------------------------------- |
+| Promotion / groupe                                      | P19                                                     |
+| Date du TD                                              | 15-12-26                                                |
+| Dépôt Git (URL)                                         | (https://192.168.20.5/ETU004898/ecommerce-20261215.git) |
+| Branche rendue                                          | `main`                                                  |
+| Dernier commit rendu (hash)                             |                                                         |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/Nanoukcd/ecommerce-20261215          |
 
 ### Membres du groupe
 
-| N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| N°  | Nom              | Prénom              | Numéro d'étudiant | E-mail                  | Identifiant Git (pseudo et e-mail des commits) |
+| --- | ---------------- | ------------------- | ----------------- | ----------------------- | ---------------------------------------------- |
+| 1   | RANOASY          | Safidimanjaka Dina  | ETU004898         | dinanoasy@gmail.com     | Noasy<br>dinanoast@gmail.com<br>               |
+| 2   | ANDRIANANDRASANA | Mihajatiana Sylvana | ETU004901         | sylvanaandria@gmail.com | Sylvana<br>sylvanaandria@gmail.com             |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut   | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | -------- | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Sylvana               |                   | en cours | 84d7eef               |
+| 1     | Table `categorie`, menu issu de la base                           | Dina                  |                   | en cours |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |          |                       |
+| 3     | Fiche produit                                                     |                       |                   |          |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |          |                       |
+| 5     | Backoffice : modification                                         |                       |                   |          |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |          |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |          |                       |
 
 ---
 
@@ -49,12 +49,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
+| -------------------- | ----- | ----- | ---------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
+| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle                                                                                                                                                                                                                                                                                                                                                                                                                                                          | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
+| 15/12/2026           | 16:00 | 16:40 | Dina       | 1     | - Vérification et adaptation du fichier `public/index.php`.<br>    <br>- Modification de la fonction `page()` pour récupérer automatiquement les catégories depuis SQLite avec `liste_categories()` et les transmettre au header.<br>    <br>- Création du fichier `app/models/categorie.php` et de la fonction `liste_categories()` utilisant `prepare()`, `execute()` et `fetchAll()`.<br>    <br>- Modification du fichier `app/views/partials/header.php` pour remplacer les catégories statiques par une boucle `foreach`. | sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php   |           | OK                             |
+|                      |       |       |            |       |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |                                                                               |           |                                |
+|                      |       |       |            |       |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |                                                                               |           |                                |
 
 ---
 
