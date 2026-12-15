@@ -4,6 +4,7 @@
 
 require __DIR__ . '/../vendor/autoload.php';
 require_once __DIR__ . '/../app/models/categorie.php';
+require_once __DIR__ . '/../app/models/produit.php';
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -43,11 +44,24 @@ Flight::route('/produits', function () {
 });
 
 // Route de la fiche d'un produit
-Flight::route('/produit/@id', function ($id) {
+Flight::route('/produit/@id:[0-9]+', function ($id) {
     page('fiche', [
         'titre' => 'Détail du produit',
         'id' => $id
     ]);
+});
+
+// Route pour afficher les produits d'une catégorie
+Flight::route('/categorie/@id:[0-9]+', function ($id) {
+
+    $produits = produits_par_categorie($id);
+    $categorie = categorie_par_id($id);
+
+    page('produits', [
+        'titre' => $categorie ? $categorie['nom'] : 'Catégorie introuvable',
+        'produits' => $produits
+    ]);
+
 });
 
 Flight::start();
