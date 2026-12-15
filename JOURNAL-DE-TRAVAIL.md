@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut   | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | -------- | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Sylvana               |                   | en cours | 84d7eef               |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Sylvana               |                   | fait | 84d7eef               |
 | 1     | Table `categorie`, menu issu de la base                           | Dina                  |                   | en cours |                       |
 | 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |          |                       |
 | 3     | Fiche produit                                                     |                       |                   |          |                       |
